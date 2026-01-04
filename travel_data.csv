@@ -1,0 +1,14 @@
+place,source_city,distance_km,rating,popularity
+Agra,Delhi,233,4.5,95
+Jaipur,Delhi,281,4.6,90
+Rishikesh,Delhi,240,4.7,88
+Manali,Delhi,540,4.8,92
+Udaipur,Jaipur,393,4.7,85
+Mount Abu,Jaipur,492,4.6,80
+Ajmer,Jaipur,135,4.4,78
+Lonavala,Mumbai,83,4.5,89
+Mahabaleshwar,Mumbai,263,4.6,87
+Goa,Mumbai,585,4.8,98
+Mysore,Bangalore,143,4.7,86
+Coorg,Bangalore,252,4.8,90
+Ooty,Bangalore,270,4.6,84
